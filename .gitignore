@@ -1,0 +1,13 @@
+# Secrets: never commit Play Console keys or deployment URLs
+*.json
+*.key
+*.pem
+secrets*
+.env*
+
+# Arduino / editor junk
+build/
+*.bin
+*.elf
+.vscode/
+.DS_Store
