@@ -7,13 +7,11 @@ A mason jar that glows like a firefly each time an app gets a new store review. 
 | | |
 |---|---|
 | **Name** | Review Firefly |
-| **Link** | This repo |
 | **Problem** | Indie app developers check the Play Console over and over for new reviews. A small light on the desk tells them without opening a screen. |
 | **For** | App developers and product teams who want live feedback in the room without another dashboard. The same pattern works for any feed a team watches. |
 | **What it does** | Pulses green for 4–5 star reviews and red for 1–3 stars, using slow ease-in/ease-out "firefly" blinks. Wi-Fi setup happens on a phone through a captive portal, so the builder never needs the owner's Wi-Fi password. A demo mode lets you test it end to end before a store account is connected. |
 | **Built with** | ESP32-S3 (Arduino, WiFiManager, NVS preferences), Google Apps Script (service-account JWT auth, Google Play Developer API v3, script cache), Apple's public reviews RSS feed (optional, untested) |
 | **Status** | Prototype from October 2026, with one unit in use by a solo Android developer. |
-| **Shareable publicly** | Yes, approved by Karlo. The app name, package ID and owner details were removed, and no keys or deployment URLs are in the repo. MIT licensed. |
 
 ## How it works
 
